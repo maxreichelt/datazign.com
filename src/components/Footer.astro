@@ -1,0 +1,28 @@
+---
+import { isCurrent, nav } from "../data/nav";
+
+const path = Astro.url.pathname;
+---
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <p class="footer-name">Datazign, Inc.</p>
+      <p>Privately held.</p>
+    </div>
+    <nav aria-label="Footer">
+      {
+        nav.map((item) => (
+          <a
+            href={item.href}
+            aria-current={isCurrent(path, item.href) ? "page" : undefined}
+          >
+            {item.label}
+          </a>
+        ))
+      }
+    </nav>
+    <p class="footer-place">Designed in California</p>
+    <p class="footer-legal">© 2026 Datazign, Inc.</p>
+  </div>
+</footer>

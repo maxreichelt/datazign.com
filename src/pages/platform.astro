@@ -1,0 +1,168 @@
+---
+import Base from "../layouts/Base.astro";
+import Figure from "../components/Figure.astro";
+---
+
+<Base
+  title="Platform"
+  description="The Datazign platform combines durable object storage, processing capacity, and a query interface in one managed cloud environment."
+>
+  <article class="page">
+    <header class="page-intro">
+      <p class="kicker">Platform</p>
+      <h1>Storage, processing, and query in one environment.</h1>
+      <p class="lede">
+        Customers place data into a managed storage layer. The same environment
+        supplies compute for transformation and batch work, and a query
+        interface for people and applications that need to read the data.
+      </p>
+    </header>
+
+    <div class="layers" aria-label="Platform layers">
+      <div class="layer-query">
+        <strong>Query interface</strong>
+        <span>Compatible with SQL workflows and other common, open languages.</span>
+      </div>
+      <div>
+        <strong>Processing</strong>
+        <span>Compatible with common and open frameworks for batch and transformation work.</span>
+      </div>
+      <div>
+        <strong>Durable storage</strong>
+        <span>Compatible with Parquet workflows and other common, open file types.</span>
+      </div>
+    </div>
+    <p class="muted prose">
+      Cataloging, access controls, and scheduling sit across those layers.
+    </p>
+
+    <section class="section" aria-labelledby="storage">
+      <h2 id="storage">Storage</h2>
+      <div class="split">
+        <div class="prose">
+          <p>
+            The storage layer is durable object storage operated by Datazign.
+            It holds large files, logs, and longer-lived collections that still
+            need occasional access, including mixed structured and unstructured
+            data.
+          </p>
+          <p>
+            The platform is compatible with Parquet workflows and with other
+            common and open file types, including columnar and row-oriented
+            formats and ordinary CSV and JSON workflows. Log files and other
+            large objects are held in the same layer.
+          </p>
+          <p>
+            Storage efficiency, query performance, governance, and multi-cloud
+            connectivity have each received attention as the work of customers
+            has changed.
+          </p>
+        </div>
+        <Figure
+          src="/images/network.jpg"
+          alt="Blue and navy network cables plugged into a patch panel."
+          width={1280}
+          height={720}
+          caption="Network cabling in an equipment rack."
+        />
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="processing">
+      <h2 id="processing">Processing</h2>
+      <div class="prose">
+        <p>
+          Processing capacity is part of the same environment. It is used for
+          transformation and batch work, whether occasional or recurring. The
+          platform is compatible with common and open processing frameworks in
+          wide use.
+        </p>
+        <p>
+          Early use was processing run from time to time against stored files
+          and logs. A later query layer allowed some customers to place
+          recurring analytical work on the platform. Both continue.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="query">
+      <h2 id="query">Query</h2>
+      <div class="prose">
+        <p>
+          The query interface is compatible with SQL workflows and with other
+          common and open languages used by analysts, engineers, and
+          developers. Some customers use it for occasional lookups. Others run
+          a substantial share of their analytical queries on the platform.
+        </p>
+        <p>
+          Query performance and support for mixed workloads have remained areas
+          of work. Customers use the platform with the systems they already
+          operate.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="facilities">
+      <h2 id="facilities">Facilities above storage and compute</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Cataloging</h3>
+          <p>
+            Basic cataloging for data held in the environment.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Access controls</h3>
+          <p>
+            Access controls for stored data and for processing and query jobs.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Scheduling</h3>
+          <p>
+            Scheduling for processing work.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="delivery">
+      <h2 id="delivery">Delivery, price, and surrounding tools</h2>
+      <div class="split">
+        <div class="prose">
+          <p>
+            The service is delivered in multi-tenant form. An additional
+            deployment runs inside a customer’s own cloud account. Some
+            organizations use that arrangement.
+          </p>
+          <p>
+            Pricing is usage-based. It reflects storage consumed and compute
+            applied to processing or query jobs. Volume-oriented arrangements
+            are used for larger accounts, and longer arrangements are used
+            where usage is more predictable.
+          </p>
+          <p>
+            Connectors are available for common sources and destinations. The
+            platform is compatible with business-intelligence and orchestration
+            workflows in wide use, and with related libraries that are common
+            and open. The depth of a given integration varies by tool and by
+            customer. The platform runs alongside tools a customer already
+            operates.
+          </p>
+          <p>
+            Capacity has been added in additional cloud regions, and multi-cloud
+            networking has been extended. Datazign is a cloud data environment
+            for storage, processing, and query workloads.
+          </p>
+        </div>
+        <Figure
+          src="/images/operations.jpg"
+          alt="An engineer holding a tablet beside an open server rack."
+          width={1152}
+          height={864}
+          caption="An engineer beside rack-mounted equipment."
+        />
+      </div>
+    </section>
+  </article>
+</Base>

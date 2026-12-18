@@ -1,0 +1,104 @@
+---
+import Base from "../layouts/Base.astro";
+import Figure from "../components/Figure.astro";
+---
+
+<Base
+  title="Customers"
+  description="Datazign is used by organizations that already hold meaningful volumes of data on one or more major public clouds."
+>
+  <article class="page">
+    <header class="page-intro">
+      <p class="kicker">Customers</p>
+      <h1>Organizations that already hold a lot of data.</h1>
+      <p class="lede">
+        Datazign’s customers use one or more major public clouds and keep
+        meaningful volumes of data. The platform is one place they store that
+        data, process it, or query it.
+      </p>
+    </header>
+
+    <section class="section" aria-labelledby="patterns">
+      <h2 id="patterns">Patterns of use</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Mixed collections</h3>
+          <p>
+            Data lakes that hold structured and unstructured content together,
+            including operational records, analytical tables, files, and logs.
+          </p>
+        </article>
+        <article class="card">
+          <h3>A layer in between</h3>
+          <p>
+            Intermediate storage and transformation between operational systems
+            and the tools used further downstream.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Longer-term holding</h3>
+          <p>
+            Repositories kept for a long period that still need occasional
+            query access.
+          </p>
+        </article>
+      </div>
+      <div class="prose">
+        <p>
+          The balance of work differs. Some customers rely on the platform
+          mainly for storage and run little processing. Others place a
+          substantial share of their analytical queries on it. Both are ordinary
+          uses of the same environment.
+        </p>
+      </div>
+    </section>
+
+    <div class="split">
+      <Figure
+        src="/images/collaboration.jpg"
+        alt="Four people standing around a laptop in a glass-walled meeting room."
+        width={1280}
+        height={720}
+        caption="A working session in an office meeting room."
+      />
+      <div class="prose">
+        <p>
+          Most customers deploy with their own teams or with third-party
+          partners. A partner program for systems integrators is part of how
+          some larger deployments are carried out.
+        </p>
+        <p>
+          Arrangements are established under contracts that reflect expected
+          usage and support needs. Customer success and support are organized
+          by tier. Commitments for availability and response time are part of
+          those arrangements, and are met in the ordinary course of operations.
+        </p>
+      </div>
+    </div>
+
+    <section class="section" aria-labelledby="engagement">
+      <h2 id="engagement">Arrangements</h2>
+      <div class="prose">
+        <p>
+          Work is carried out under contract. Further use has come from
+          organizations that already operate mixed storage and analytics
+          environments.
+        </p>
+        <p>
+          Growth has been steady. The customer base widened beyond the earliest
+          users after the query layer, support options, and basic compliance
+          capabilities were in place. The company has continued to add storage
+          volume and query activity from the organizations it already serves.
+        </p>
+      </div>
+    </section>
+
+    <Figure
+      src="/images/engineering-floor.jpg"
+      alt="People working at desks in an open office with a navy wall and large windows."
+      width={1280}
+      height={720}
+      caption="An open engineering floor."
+    />
+  </article>
+</Base>

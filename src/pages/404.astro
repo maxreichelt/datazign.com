@@ -1,0 +1,24 @@
+---
+import Base from "../layouts/Base.astro";
+import { nav } from "../data/nav";
+---
+
+<Base
+  title="Page not found"
+  description="This address is not a page on the Datazign site."
+>
+  <article class="page missing">
+    <header class="page-intro">
+      <p class="kicker">Datazign, Inc.</p>
+      <h1>This address is not a page on this site.</h1>
+      <p class="lede">The site contains the pages listed below.</p>
+    </header>
+    <nav class="page-list" aria-label="Pages on this site">
+      {
+        nav.map((item) => (
+          <a href={item.href}>{item.label}</a>
+        ))
+      }
+    </nav>
+  </article>
+</Base>

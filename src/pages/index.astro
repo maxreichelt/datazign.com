@@ -1,0 +1,141 @@
+---
+import Base from "../layouts/Base.astro";
+import Figure from "../components/Figure.astro";
+---
+
+<Base
+  title="Datazign"
+  description="Datazign, Inc. operates a managed cloud environment for storage, processing, and query workloads."
+>
+  <article class="page">
+    <header class="page-intro">
+      <p class="kicker">Datazign, Inc.</p>
+      <h1>A managed cloud environment for storage, processing, and query.</h1>
+      <p class="lede">
+        Datazign operates a cloud platform on which organizations keep substantial
+        volumes of data and run processing or query jobs against that data. The
+        company runs the infrastructure underneath that work.
+      </p>
+    </header>
+
+    <ul class="facts">
+      <li>
+        <span>Founded</span>
+        <strong>Around 2013</strong>
+      </li>
+      <li>
+        <span>Based</span>
+        <strong>San Francisco Bay Area</strong>
+      </li>
+      <li>
+        <span>Ownership</span>
+        <strong>Privately held</strong>
+      </li>
+      <li>
+        <span>Arrangements</span>
+        <strong>By contract</strong>
+      </li>
+    </ul>
+
+    <div class="split">
+      <div class="prose">
+        <p>
+          The company was founded in the San Francisco Bay Area by a small group
+          of engineers who had worked on large-scale data systems. The first
+          service followed a private beta. Early use was durable storage for
+          large files and logs, with processing jobs run from time to time.
+        </p>
+        <p>
+          The platform later brought storage, processing capacity, and a query
+          interface into one environment. It is used for mixed collections of
+          operational, analytical, and unstructured data. Services are provided
+          under contract.
+        </p>
+        <p>
+          Customers already hold meaningful volumes of data and already use one
+          or more major public clouds. Some use the platform mainly for storage
+          with light processing. Others run a substantial share of their
+          analytical queries on it.
+        </p>
+      </div>
+      <Figure
+        src="/images/hero-office.jpg"
+        alt="An empty office floor at dusk, with rows of monitors facing a city skyline."
+        width={1280}
+        height={720}
+        caption="Workstations in a software office."
+        priority={true}
+      />
+    </div>
+
+    <section class="section" aria-labelledby="environment">
+      <h2 id="environment">What the environment contains</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Storage</h3>
+          <p>
+            A managed place for large files, logs, and mixed collections of
+            data. Compatible with Parquet workflows, and with other common and
+            open file types that organizations already use.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Processing</h3>
+          <p>
+            Compute for transformation, batch work, and similar jobs, alongside
+            the stored data. Compatible with common and open frameworks that
+            are already widely used.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Query</h3>
+          <p>
+            A query interface for analysts, engineers, and developers.
+            Compatible with SQL workflows and with other common and open
+            languages in wide use.
+          </p>
+        </article>
+      </div>
+      <div class="prose">
+        <p>
+          Cataloging, access controls, and scheduling are included.
+          Connectors cover common sources and destinations. The platform is
+          compatible with business-intelligence and orchestration tools in wide
+          use. The depth of those integrations varies by tool and by customer.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="delivery">
+      <h2 id="delivery">How the service is delivered</h2>
+      <div class="split">
+        <Figure
+          src="/images/datacenter.jpg"
+          alt="A row of server cabinets with blue indicator lights in a data center aisle."
+          width={1280}
+          height={720}
+          caption="Equipment in a data center aisle."
+        />
+        <div class="prose">
+          <p>
+            The service is multi-tenant. A separate deployment runs inside a
+            customer’s own cloud account and is used by some organizations that
+            prefer that arrangement.
+          </p>
+          <p>
+            Pricing follows storage consumed and compute applied to processing
+            and query jobs. Longer arrangements are used by accounts with larger
+            or more predictable needs.
+          </p>
+          <p>
+            The platform is used alongside tools an organization already
+            operates. It is a cloud data environment for storage, processing,
+            and query. It is not a machine-learning system, a real-time
+            streaming product, or a replacement for every form of data
+            warehouse.
+          </p>
+        </div>
+      </div>
+    </section>
+  </article>
+</Base>

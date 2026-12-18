@@ -1,0 +1,25 @@
+---
+interface Props {
+  src: string;
+  alt: string;
+  width: number;
+  height: number;
+  caption: string;
+  priority?: boolean;
+}
+
+const { src, alt, width, height, caption, priority = false } = Astro.props;
+---
+
+<figure class="frame">
+  <img
+    src={src}
+    alt={alt}
+    width={width}
+    height={height}
+    loading={priority ? "eager" : "lazy"}
+    decoding="async"
+    fetchpriority={priority ? "high" : "auto"}
+  />
+  <figcaption>{caption}</figcaption>
+</figure>

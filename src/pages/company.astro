@@ -1,0 +1,106 @@
+---
+import Base from "../layouts/Base.astro";
+import Figure from "../components/Figure.astro";
+---
+
+<Base
+  title="Company"
+  description="Datazign, Inc. is a privately held cloud data company founded around 2013 in the San Francisco Bay Area."
+>
+  <article class="page">
+    <header class="page-intro">
+      <p class="kicker">Company</p>
+      <h1>Founded around 2013 in the San Francisco Bay Area.</h1>
+      <p class="lede">
+        Datazign, Inc. is privately held. It was started by a small group of
+        engineers with experience building large-scale data systems, to offer a
+        managed cloud environment for storing data and running jobs against it.
+      </p>
+    </header>
+
+    <div class="split">
+      <div class="prose">
+        <p>
+          The company is still based in the San Francisco Bay Area. Engineering
+          is the largest function. Product management and design are
+          comparatively lean. The organization has stayed relatively flat and
+          has not gone through a major structural change in recent years.
+        </p>
+        <p>
+          Members of the original founding group remain involved in leadership
+          or advisory roles. Others have moved on. The senior leadership team
+          includes people with backgrounds in enterprise software, cloud
+          infrastructure, and large-scale systems engineering.
+        </p>
+      </div>
+      <Figure
+        src="/images/building.jpg"
+        alt="A glass office building under an overcast sky, with young trees and wet pavement."
+        width={1280}
+        height={720}
+        caption="A glass office building."
+        priority={true}
+      />
+    </div>
+
+    <section class="section" aria-labelledby="history">
+      <h2 id="history">Development</h2>
+      <div class="stack">
+        <article>
+          <h3>First service</h3>
+          <p>
+            A private beta came first. The first generally available service
+            followed. Early use centered on durable storage for large files and
+            logs, and on processing jobs run from time to time.
+          </p>
+        </article>
+        <article>
+          <h3>Query layer</h3>
+          <p>
+            The engineering team grew, and a more capable query layer was added.
+            Some customers then placed recurring analytical work on the
+            platform.
+          </p>
+        </article>
+        <article>
+          <h3>Larger organizations</h3>
+          <p>
+            Later work prepared the service for larger organizations. Formal
+            support options, basic compliance capabilities, and a partner
+            program for systems integrators were introduced. The customer base
+            widened past the earliest adopters.
+          </p>
+        </article>
+        <article>
+          <h3>Recent years</h3>
+          <p>
+            Storage volume and query activity have continued to accumulate.
+            Capacity has been added in further cloud regions. Multi-cloud
+            networking has been extended. Most customers deploy with their own
+            teams or with third-party partners.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="work">
+      <h2 id="work">Ongoing work</h2>
+      <div class="prose">
+        <p>
+          The company continues to work on platform reliability, query
+          performance, and support for mixed workloads. Customers keep their
+          own architectural patterns. The product surface stays broad: durable
+          storage, flexible processing, and querying inside a managed cloud
+          environment.
+        </p>
+        <p>
+          The balance of attention among storage efficiency, query performance,
+          governance, and multi-cloud connectivity has shifted with customer
+          needs. The platform remains a managed environment for storage,
+          processing, and query, compatible with common and open file types,
+          frameworks, and languages.
+        </p>
+      </div>
+    </section>
+  </article>
+</Base>
